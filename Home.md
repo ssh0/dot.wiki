@@ -1,4 +1,4 @@
-This script can manage your dotfiles.
+dot - This script can manage your dotfiles.
 
 ## Manage dotfiles - How?
 
@@ -40,5 +40,3 @@ dot clone; dot set
 You can set all the symbolic links by a link list created by `dot add` command.
 
 If the file already exists, this script asks you what to do next.
-
-<!-- vim: ft=markdown -->
