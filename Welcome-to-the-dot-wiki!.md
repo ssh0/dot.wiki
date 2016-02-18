@@ -1,5 +1,3 @@
-# Welcome to the dot wiki!
-
 This script can manage your dotfiles.
 
 ## Manage dotfiles - How?
@@ -17,7 +15,7 @@ It is very painful if you do that by hand isn't it?
 I wrote this script to make it easy the process 3 and 4.
 
 
-### Add new file to your dotfiles and make symbolic link from it (Backup)
+## Add new file to your dotfiles and make symbolic link from it (Backup)
 
 Using this script,
 
@@ -29,7 +27,7 @@ dot add file1 ~/.dotfiles/path/to/file1
 
 Unlike other tools to manage dotfiles, this script allows you to have arbitrary directory structure.
 
-### Clone the repository and make the symbolic links in a new environment (Restore)
+## Clone the repository and make the symbolic links in a new environment (Restore)
 
 Using this script,
 
